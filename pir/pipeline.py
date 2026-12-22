@@ -62,7 +62,11 @@ def run_plan(
     out_dir.mkdir(parents=True, exist_ok=True)
     if case_dir is not None:
         bundle = load_standalone(case_dir, policy)
-        src_dir = str(case_dir.resolve())
+        from . import ROOT as _REPO_ROOT
+        try:
+            src_dir = case_dir.resolve().relative_to(_REPO_ROOT.resolve()).as_posix()
+        except ValueError:
+            src_dir = str(case_dir.resolve())
     elif slice4_dir is not None and post_crm and job_results and history and manifest:
         bundle = load_slice4_release(slice4_dir, post_crm, job_results, history, manifest, policy)
         src_dir = str(slice4_dir.resolve())

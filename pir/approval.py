@@ -85,7 +85,10 @@ def approve_packet(
 
     src_dir_str = packet.get("source_dir", "")
     if src_dir_str:
+        from . import ROOT as _REPO_ROOT
         src_dir = Path(src_dir_str)
+        if not src_dir.is_absolute():
+            src_dir = _REPO_ROOT / src_dir
         for name, expected_h in packet.get("input_hashes", {}).items():
             if name.startswith("slice4/"):
                 continue
