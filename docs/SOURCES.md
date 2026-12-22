@@ -21,4 +21,4 @@ Checked on 22 December 2026 (Europe/London). No external code or prose was copie
 - GitHub search (`gh search repos` for HubSpot import / Salesforce rollback): returned general import scripts (`HubSpot/sample-apps-imports`, etc.); no post-import reconciliation and hash-bound rollback ledger reused.
 - LinkedIn: not covered (no sanctioned connector path in this run).
 - Original inspiration (reference only, linked comment repo not inspected): https://lnkd.in/p/eJhCh6P5
-- Vendored upstream (MIT, own repo, 0 files SHA-256 pinned in `vendor/VENDOR.sha256`): https://github.com/rubianaseem/lead-aware-import-guard at commit `9a704758800ce6540226d27afaff5223f4be2f9c`.
+- Vendored upstream (MIT, own repo, 184 files SHA-256 pinned in `vendor/VENDOR.sha256`): https://github.com/rubianaseem/lead-aware-import-guard at commit `9a704758800ce6540226d27afaff5223f4be2f9c`.

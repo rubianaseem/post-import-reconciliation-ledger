@@ -342,7 +342,7 @@ def run_all() -> tuple[int, int, list[str]]:
         lock = ROOT / "vendor" / "VENDOR.sha256"
         base = ROOT / "vendor" / "lead-aware-import-guard"
         lines = [ln.strip() for ln in lock.read_text(encoding="utf-8").splitlines() if ln.strip()]
-        assert len(lines) == 0
+        assert len(lines) == 184
         for ln in lines[:40] + lines[-40:]:
             h, rel = ln.split("  ", 1)
             assert sha256_file(base / rel) == h, f"vendor drift: {rel}"

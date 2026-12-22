@@ -38,7 +38,7 @@ class TestCore(unittest.TestCase):
         lock = ROOT / "vendor" / "VENDOR.sha256"
         base = ROOT / "vendor" / "lead-aware-import-guard"
         lines = [ln.strip() for ln in lock.read_text(encoding="utf-8").splitlines() if ln.strip()]
-        self.assertEqual(len(lines), 0)
+        self.assertEqual(len(lines), 184)
         for ln in lines:
             h, rel = ln.split("  ", 1)
             self.assertEqual(sha256_file(base / rel), h, rel)
