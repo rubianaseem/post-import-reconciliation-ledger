@@ -1,0 +1,67 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "2026-12-london-summit",
+  "removed_rows": [
+    {
+      "email": "graham.lee@orbit.example",
+      "reason": "COVERAGE_OPTOUT_NOT_SYNCED",
+      "row_id": "7"
+    }
+  ],
+  "rows": [
+    {
+      "action": "update",
+      "email": "amy.shaw@kestrel.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Kestrel Health Ltd",
+        "country": "united_kingdom"
+      }
+    },
+    {
+      "action": "update",
+      "email": "ben.okafor@harbor.example",
+      "row_id": "2",
+      "writes": {
+        "company": "Harbor Cloud"
+      }
+    },
+    {
+      "action": "update",
+      "email": "claire.wu@meridian.example",
+      "row_id": "3",
+      "writes": {
+        "lead_source": "event"
+      }
+    },
+    {
+      "action": "update",
+      "email": "dan.ellis@quartz.example",
+      "row_id": "4",
+      "writes": {
+        "country": "germany"
+      }
+    },
+    {
+      "action": "create",
+      "email": "eva.novak@cedar.example",
+      "row_id": "5",
+      "writes": {
+        "company": "Cedar AI",
+        "lifecyclestage": "lead"
+      }
+    },
+    {
+      "action": "update",
+      "email": "fiona.reid@lumen.example",
+      "row_id": "6",
+      "writes": {
+        "company": "Lumen Data"
+      }
+    }
+  ]
+}

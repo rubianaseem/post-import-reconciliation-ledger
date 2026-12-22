@@ -1,0 +1,10 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,amy.shaw@kestrel.example,HS-101,updated,2026-12-22T10:00:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-1,
+1,amy.shaw@kestrel.example,HS-101,updated,2026-12-22T10:01:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-1,
+2,ben.okafor@harbor.example,HS-102,updated,2026-12-22T10:02:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-2,
+3,claire.wu@meridian.example,HS-103,updated,2026-12-22T10:03:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-3,
+4,dan.ellis@quartz.example,HS-104,updated,2026-12-22T10:04:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-4,
+5,eva.novak@cedar.example,HS-105A,created,2026-12-22T10:05:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-5a,
+5,eva.novak@cedar.example,HS-105B,created,2026-12-22T10:05:30Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-5b,
+6,fiona.reid@lumen.example,HS-106,updated,2026-12-22T10:06:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-6,
+7,graham.lee@orbit.example,HS-107,updated,2026-12-22T10:07:00Z,60ae54dcc7a646894c41b75886a9128fb9c3347989bc27b30b8ea445116352d8,,,k-7,
