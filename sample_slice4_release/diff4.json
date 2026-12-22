@@ -1,0 +1,96 @@
+{
+  "approved_rows": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "held_numeric_columns": [],
+  "held_rows_coverage": [
+    1,
+    4
+  ],
+  "ops": [
+    {
+      "after": "90000",
+      "before": "",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "grace.mensah@northwind.example.com",
+      "kind": "update_value",
+      "op_id": "d368a4d139867a25",
+      "property": "annual_revenue",
+      "row": 2
+    },
+    {
+      "after": "Northwind",
+      "before": "Northwind Analytics",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "grace.mensah@northwind.example.com",
+      "kind": "update_value",
+      "op_id": "3c0a8200a8069121",
+      "property": "company",
+      "row": 2
+    },
+    {
+      "after": "1200000",
+      "before": "",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "elena.rossi@kestrel.example.com",
+      "kind": "update_value",
+      "op_id": "699af5c5a8c87ed0",
+      "property": "annual_revenue",
+      "row": 3
+    },
+    {
+      "after": "Kestrel",
+      "before": "Kestrel Health",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "elena.rossi@kestrel.example.com",
+      "kind": "update_value",
+      "op_id": "50d2b33e7754cdd5",
+      "property": "company",
+      "row": 3
+    },
+    {
+      "after": "250000",
+      "before": "",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "nadia.haddad@lumen.example.com",
+      "kind": "update_value",
+      "op_id": "97bc54ffea539757",
+      "property": "annual_revenue",
+      "row": 5
+    },
+    {
+      "after": "Lumen",
+      "before": "Lumen Retail",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "nadia.haddad@lumen.example.com",
+      "kind": "update_value",
+      "op_id": "ccdfd612acd8ca01",
+      "property": "company",
+      "row": 5
+    },
+    {
+      "after": "1200000",
+      "before": "",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "aoife.byrne@northwind.example.com",
+      "kind": "update_value",
+      "op_id": "a72b51f4e44ff8f0",
+      "property": "annual_revenue",
+      "row": 7
+    },
+    {
+      "after": "Northwind",
+      "before": "Northwind Analytics",
+      "change_id": "imp2-ca2cdc1ff9",
+      "email": "aoife.byrne@northwind.example.com",
+      "kind": "update_value",
+      "op_id": "bdf9c03f40ac68bb",
+      "property": "company",
+      "row": 7
+    }
+  ],
+  "slice3_ops": 12
+}

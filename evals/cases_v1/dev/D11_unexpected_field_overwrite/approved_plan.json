@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "bc551471023b33d941bce3cac28e07b84bb0b8786d36e7456b4074bdd7974904",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D11_unexpected_field_overwrite",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "mia@theta.example",
+      "row_id": "1",
+      "writes": {
+        "industry": "fintech"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+record_id,email,alt_emails,lifecyclestage,email_opt_out,company,lead_source,annual_revenue,industry,owner_id,country,last_modified_by,last_modified_at,crm_note
+SF-120,elena@birch.example,,lead,false,Birch AI,event,500000,software,rep-5,united_kingdom,rep-5,2026-12-22T11:10:00Z,

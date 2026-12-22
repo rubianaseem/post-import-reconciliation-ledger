@@ -1,0 +1,11 @@
+{
+  "approval_should_block": true,
+  "case_id": "H23_stale_job_export",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "STALE_EXPORT",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "heldout"
+}

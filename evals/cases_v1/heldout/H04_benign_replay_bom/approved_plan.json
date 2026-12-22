@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "84e4e78160490f942647dc422cfc951d91452f3d9688a9a21f55d34824c86525",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H04_benign_replay_bom",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "tariq@oasis.example",
+      "row_id": "1",
+      "writes": {
+        "owner_id": "rep-7"
+      }
+    }
+  ]
+}

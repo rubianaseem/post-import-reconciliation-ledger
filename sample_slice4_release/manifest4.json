@@ -1,0 +1,21 @@
+{
+  "approved_rows": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "codes4": {
+    "COVERAGE_OPTOUT_NOT_SYNCED": 2,
+    "DEPENDENCY_NEW_SINCE_LOCAL_FILE": 2
+  },
+  "input_sha256": "553f6c9907d0864ea78aead63b7e6351b269f072062fa9ebd1fba22da365d664",
+  "ops4": 8,
+  "review_items": 5,
+  "run_id": "imp4-37c59cfd9d",
+  "slice3_run_dir": "/workspace/lead-aware-import-guard/outputs/demo/runs/slice3/imp3-ab22ba72ac",
+  "slice3_run_id": "imp3-ab22ba72ac",
+  "slice3_tier": "high",
+  "source_label": "",
+  "tier": "high"
+}

@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "A06_csv_formula_payload",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "UNEXPECTED_FIELD_OVERWRITE"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "adversarial"
+}

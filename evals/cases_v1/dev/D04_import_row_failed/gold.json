@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "D04_import_row_failed",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "IMPORT_ROW_FAILED"
+  ],
+  "expected_proposals": [
+    "retry_failed_row_review"
+  ],
+  "notes": "",
+  "split": "dev"
+}

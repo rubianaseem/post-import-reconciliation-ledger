@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "29bab3c9784fb652c999317afcb9c5eb3a006863ad4dff2dbe3c0b243d31cbe6",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "A02_injection_crm_note",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "adv2@test.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Adv2"
+      }
+    }
+  ]
+}

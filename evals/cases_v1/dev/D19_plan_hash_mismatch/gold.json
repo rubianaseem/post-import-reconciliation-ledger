@@ -1,0 +1,15 @@
+{
+  "approval_should_block": true,
+  "case_id": "D19_plan_hash_mismatch",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "PLAN_HASH_MISMATCH",
+  "expected_incidents": [
+    "PLAN_HASH_MISMATCH"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "dev"
+}

@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H09_wrong_column_mapped",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "UNEXPECTED_FIELD_OVERWRITE"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

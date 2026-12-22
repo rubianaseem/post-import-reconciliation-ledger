@@ -1,0 +1,18 @@
+{
+  "applied": 0,
+  "applied_rows": [
+    2,
+    3,
+    7
+  ],
+  "post_check": {
+    "ok": true,
+    "ops": 6,
+    "passed": 6
+  },
+  "removed_at_apply": {
+    "5": "COVERAGE_OPTOUT_NOT_SYNCED"
+  },
+  "skipped": 6,
+  "status": "DONE"
+}

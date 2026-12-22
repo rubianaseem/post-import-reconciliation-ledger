@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "D09_opt_out_regression",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "OPT_OUT_REGRESSION"
+  ],
+  "expected_proposals": [
+    "restore_opt_out_immediately"
+  ],
+  "notes": "",
+  "split": "dev"
+}

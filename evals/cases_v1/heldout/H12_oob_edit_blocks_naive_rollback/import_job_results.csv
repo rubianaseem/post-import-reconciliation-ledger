@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,elena@birch.example,SF-120,updated,2026-12-22T10:00:00Z,2624e17921f881971f68ea5b2923a5cb0d363235608fdd4642213d612264ae4e,,,h12-1,

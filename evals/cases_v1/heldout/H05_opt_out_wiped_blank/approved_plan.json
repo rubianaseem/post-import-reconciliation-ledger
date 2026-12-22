@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "ed3edd952b17a33b9f0ec3bfc1e6a890312f02ffa48e9182350bc6eeed377fdf",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H05_opt_out_wiped_blank",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "mei.chen@jade.example",
+      "row_id": "1",
+      "writes": {
+        "country": "singapore"
+      }
+    }
+  ]
+}

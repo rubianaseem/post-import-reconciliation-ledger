@@ -1,0 +1,40 @@
+{
+  "approvers": [
+    {
+      "id": "rubia",
+      "name": "Rubia Naseem",
+      "role": "Head of GTM Engineering",
+      "max_tier": "high"
+    },
+    {
+      "id": "mops-lead",
+      "name": "Alex Morgan",
+      "role": "Marketing Operations Lead",
+      "max_tier": "high"
+    },
+    {
+      "id": "revops-analyst",
+      "name": "Sam Patel",
+      "role": "RevOps Analyst",
+      "max_tier": "medium"
+    }
+  ],
+  "refused_patterns": [
+    "agent",
+    "claude",
+    "gpt",
+    "llm",
+    "bot",
+    "auto",
+    "automation",
+    "model",
+    "ai",
+    "service",
+    "system",
+    "script",
+    "daemon",
+    "worker",
+    "codex",
+    "grok"
+  ]
+}

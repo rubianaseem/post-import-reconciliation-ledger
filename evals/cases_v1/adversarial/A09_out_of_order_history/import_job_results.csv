@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,adv9@test.example,ADV-9,updated,2026-12-22T10:00:00Z,c0d7912a95400f48498d176b11a238771ae781fa32a0a8080c71cbba44724a4d,,,a09-1,

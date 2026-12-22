@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,chloe@elm.example,SF-140,updated,2026-12-07T11:00:00Z,b9ef452350f85f7dd1b6ae71eb74b7abb45ff0e9fc6a3236fd1c403e8aca7f62,,,h14-1,

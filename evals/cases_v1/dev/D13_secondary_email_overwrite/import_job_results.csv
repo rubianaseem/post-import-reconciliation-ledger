@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,omar.alt@kappa.example,C-1301,updated,2026-12-22T10:00:00Z,106f48e693cb9edb34e5a26ef66aecbd0479ae54062974bff1504a0a14654d91,,,k-d13-1,true

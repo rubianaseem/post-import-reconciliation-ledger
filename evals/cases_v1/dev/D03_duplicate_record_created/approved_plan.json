@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "fab2deb41f7b1e93ff497343cbde3eb68d2699d7923e51b8e83ac1dcc8724532",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D03_duplicate_record_created",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "dan@east.example",
+      "row_id": "1",
+      "writes": {
+        "company": "East Plc"
+      }
+    }
+  ]
+}

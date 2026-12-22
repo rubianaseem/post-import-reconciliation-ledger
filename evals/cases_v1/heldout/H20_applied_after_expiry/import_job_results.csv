@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,vera@ash.example,SF-200,updated,2026-12-22T10:15:00Z,0f786d95dc5ac3528502fb4152b17f583e22363cc10757542ff46ca18ff400c0,,,h20-1,

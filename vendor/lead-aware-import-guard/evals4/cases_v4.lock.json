@@ -1,0 +1,14 @@
+{
+ "algorithm": "sha256",
+ "builder_sha256": "530e5dbfaaff3f7f23106b73e5549bef111f63bd95c159c9cef1fa7097a4f21c",
+ "counts": {
+  "dev": 28,
+  "heldout": 52
+ },
+ "files": {
+  "dev.json": "a211f79a406637b689e6ba44d6c6a4057192b6b744a8bcc22f40ac04a632b926",
+  "heldout.json": "6390ffa3c6844b9b51fccfe0cd1fea07e2b96141e6123095b642e36e3d63a50d"
+ },
+ "note": "Locked before any slice 4 code (lig/) existed. Do not edit the held-out split; a changed hash is reported by run_evals.py.",
+ "version": "cases_v4"
+}

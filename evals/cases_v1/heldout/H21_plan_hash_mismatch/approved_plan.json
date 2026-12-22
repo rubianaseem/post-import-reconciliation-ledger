@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "c41148c7b7c895bf1aa24a8d6c367d6f50cf7be9b7a19ab096a4666b8de13f7d",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H21_plan_hash_mismatch",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "eli@hawthorn.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Hawthorn"
+      }
+    }
+  ]
+}

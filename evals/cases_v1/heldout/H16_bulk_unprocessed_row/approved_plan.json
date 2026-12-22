@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "312286761d56b05684b53d409211c2f6e4055256506dd5c23a6f0bc8c15fdc2f",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H16_bulk_unprocessed_row",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "sofia@redwood.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Redwood"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "b625e5223c2fe0cac8b340c2c74b294102e60f934ccc7a3ce698fe339bb71810",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "A07_malformed_job_row",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "adv7@test.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Adv7"
+      }
+    }
+  ]
+}

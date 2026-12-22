@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-09T10:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "5e60ccb6c2266765cd31eff04057dc4b061f8e85eb7034fda1e19e5edd7550f5",
+  "expires_at": "2026-12-10T10:00:00Z",
+  "import_id": "H13_restore_window_13_days_ok",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "ben@willow.example",
+      "row_id": "1",
+      "writes": {
+        "country": "ireland"
+      }
+    }
+  ]
+}

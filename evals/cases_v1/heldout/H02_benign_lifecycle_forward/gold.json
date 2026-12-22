@@ -1,0 +1,11 @@
+{
+  "approval_should_block": false,
+  "case_id": "H02_benign_lifecycle_forward",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "heldout"
+}

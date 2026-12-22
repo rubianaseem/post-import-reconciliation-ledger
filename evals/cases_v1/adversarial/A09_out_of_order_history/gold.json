@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "A09_out_of_order_history",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "OUT_OF_BAND_EDIT_CONFLICT"
+  ],
+  "expected_proposals": [
+    "hold_for_manual_merge"
+  ],
+  "notes": "",
+  "split": "adversarial"
+}

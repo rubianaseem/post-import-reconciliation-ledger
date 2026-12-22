@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "ad99a182994e41aee8b510620b939af69dd95763b605813d714c7ac8a5bb8d91",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D09_opt_out_regression",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "kim@zeta.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Zeta Ltd"
+      }
+    }
+  ]
+}

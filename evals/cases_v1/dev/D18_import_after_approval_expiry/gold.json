@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "D18_import_after_approval_expiry",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "IMPORT_AFTER_APPROVAL_EXPIRY"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "dev"
+}

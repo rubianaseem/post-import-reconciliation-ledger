@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "2624e17921f881971f68ea5b2923a5cb0d363235608fdd4642213d612264ae4e",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H12_oob_edit_blocks_naive_rollback",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "elena@birch.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Birch AI"
+      }
+    }
+  ]
+}

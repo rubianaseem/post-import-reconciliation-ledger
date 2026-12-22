@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "4ba9b45b21b572a2960027a588933e52fbe9232daa2fbc00949b54931a5f823b",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H02_benign_lifecycle_forward",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "nora.beck@harbor.example",
+      "row_id": "1",
+      "writes": {
+        "lifecyclestage": "mql"
+      }
+    }
+  ]
+}

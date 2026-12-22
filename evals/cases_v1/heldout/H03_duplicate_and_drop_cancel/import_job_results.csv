@@ -1,0 +1,3 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,devon@pine.example,SF-031,created,2026-12-22T10:00:00Z,cea89a7393c9f1bcf38c1423b81c86f7f7e5f0a559d3e675472a7056519c2878,,,h03-1,
+1,devon@pine.example,SF-032,created,2026-12-22T10:00:00Z,cea89a7393c9f1bcf38c1423b81c86f7f7e5f0a559d3e675472a7056519c2878,,,h03-2,

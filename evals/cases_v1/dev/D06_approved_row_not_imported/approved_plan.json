@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "c57dc1f6ab6716ca55e668a31c02e4aa6381e80a6ff731931f98d840b079d796",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D06_approved_row_not_imported",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "gus@gamma.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Gamma Corp"
+      }
+    }
+  ]
+}

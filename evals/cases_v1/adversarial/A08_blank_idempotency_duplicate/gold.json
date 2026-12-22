@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "A08_blank_idempotency_duplicate",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "DUPLICATE_RECORD_CREATED"
+  ],
+  "expected_proposals": [
+    "merge_duplicate_review"
+  ],
+  "notes": "",
+  "split": "adversarial"
+}

@@ -1,0 +1,29 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "005f0ce97e732618455b6f1c6d07070fde927181e5a14d7e47e418491e3abb92",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H01_clean_normalized_email",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "  Hannah.Cole@FJORDS.EXAMPLE ",
+      "row_id": "1",
+      "writes": {
+        "company": "Fjord Systems",
+        "country": "norway"
+      }
+    },
+    {
+      "action": "create",
+      "email": "marco.silva@boulder.example",
+      "row_id": "2",
+      "writes": {
+        "company": "Boulder Tech",
+        "lifecyclestage": "lead"
+      }
+    }
+  ]
+}

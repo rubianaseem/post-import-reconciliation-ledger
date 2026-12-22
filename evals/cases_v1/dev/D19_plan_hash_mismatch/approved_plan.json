@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "fbf7342efceda08fbaed07ee70f5a2abb5ffcd01ba46c9a3cb928a6c57758ef4",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D19_plan_hash_mismatch",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "uma@pi.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Pi Ltd"
+      }
+    }
+  ]
+}

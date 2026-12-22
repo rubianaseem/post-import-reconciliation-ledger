@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,ben@willow.example,SF-130,updated,2026-12-09T12:00:00Z,5e60ccb6c2266765cd31eff04057dc4b061f8e85eb7034fda1e19e5edd7550f5,,,h13-1,

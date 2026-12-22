@@ -1,0 +1,11 @@
+{
+  "approval_should_block": false,
+  "case_id": "A07_malformed_job_row",
+  "expect_dead_letters": 1,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "adversarial"
+}

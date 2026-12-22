@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "58b4c818619082d5748ace9e3153f28d21a05d41f418e3ee2057a3a13782aea7",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D14_out_of_band_edit_conflict",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "paul@lambda.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Lambda Co"
+      }
+    }
+  ]
+}

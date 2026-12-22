@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "145d75f09913dea4974a677b728d642efea07ae00e54b92d91e54b832a8f2208",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H22_missing_history_export_time",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "ruby@hazel.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Hazel"
+      }
+    }
+  ]
+}

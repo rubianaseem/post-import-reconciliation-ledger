@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,felix@maple.example,SF-080,updated,2026-12-22T10:00:00Z,1c079c5d0df9ab151326e9f186cd05e1bf513ca4b353b0233d086ff754bf39ed,,,h08-1,

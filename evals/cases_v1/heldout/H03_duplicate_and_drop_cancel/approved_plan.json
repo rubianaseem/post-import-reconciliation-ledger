@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "cea89a7393c9f1bcf38c1423b81c86f7f7e5f0a559d3e675472a7056519c2878",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H03_duplicate_and_drop_cancel",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "devon@pine.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Pine"
+      }
+    },
+    {
+      "action": "create",
+      "email": "aria@cedar.example",
+      "row_id": "2",
+      "writes": {
+        "company": "Cedar"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "base_content_hash": "645ccec89a0e7d4afa12fc9d2df9c4584984605656477b0c2fd2945e72f3bfdc",
+  "bundle_sha256": "bd2b66413fcb73d62ecb6ee6a6b13541a0531f4d078a606751474c6c7ebc74c0",
+  "change_id": "imp2-ca2cdc1ff9",
+  "pre_state": {
+    "archived_properties": [],
+    "lifecycle_rules": [],
+    "properties": {},
+    "records": {
+      "aoife.byrne@northwind.example.com": {
+        "company": "Northwind Analytics",
+        "consent_source": "",
+        "country": "united_kingdom",
+        "email": "aoife.byrne@northwind.example.com",
+        "firstname": "Aoife",
+        "hs_email_optout": "false",
+        "hs_lead_status": "new",
+        "industry": "software",
+        "lastname": "Byrne",
+        "lead_source": "paid_search",
+        "legacy_campaign_code": "",
+        "lifecyclestage": "subscriber",
+        "marketing_consent": "not_granted",
+        "region": "emea"
+      },
+      "elena.rossi@kestrel.example.com": {
+        "company": "Kestrel Health",
+        "consent_source": "",
+        "country": "germany",
+        "email": "elena.rossi@kestrel.example.com",
+        "firstname": "Elena",
+        "hs_email_optout": "false",
+        "hs_lead_status": "open",
+        "industry": "healthcare",
+        "lastname": "Rossi",
+        "lead_source": "organic_search",
+        "legacy_campaign_code": "",
+        "lifecyclestage": "marketingqualifiedlead",
+        "marketing_consent": "not_granted",
+        "region": "emea"
+      },
+      "grace.mensah@northwind.example.com": {
+        "company": "Northwind Analytics",
+        "consent_source": "Webinar registration form",
+        "country": "united_kingdom",
+        "email": "grace.mensah@northwind.example.com",
+        "firstname": "Grace",
+        "hs_email_optout": "false",
+        "hs_lead_status": "new",
+        "industry": "software",
+        "lastname": "Mensah",
+        "lead_source": "paid_search",
+        "legacy_campaign_code": "",
+        "lifecyclestage": "subscriber",
+        "marketing_consent": "granted",
+        "region": "emea"
+      }
+    }
+  },
+  "property_order": [
+    "email",
+    "firstname",
+    "lastname",
+    "company",
+    "jobtitle",
+    "phone",
+    "country",
+    "lifecyclestage",
+    "lead_source",
+    "industry",
+    "annual_revenue",
+    "numemployees",
+    "event_attended_date",
+    "marketing_consent",
+    "consent_source",
+    "product_interest",
+    "notes",
+    "region",
+    "hs_lead_status",
+    "legacy_campaign_code",
+    "hs_email_optout"
+  ],
+  "touched": {
+    "properties": [],
+    "records": [
+      "aoife.byrne@northwind.example.com",
+      "elena.rossi@kestrel.example.com",
+      "grace.mensah@northwind.example.com"
+    ]
+  },
+  "touched_hash": "a4c2c77f8e4e939cf839af552ef8bd220c241c5acb5c32fe3984fed4f262fb64"
+}

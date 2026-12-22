@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "106f48e693cb9edb34e5a26ef66aecbd0479ae54062974bff1504a0a14654d91",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D13_secondary_email_overwrite",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "omar.alt@kappa.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Kappa Alt"
+      }
+    }
+  ]
+}

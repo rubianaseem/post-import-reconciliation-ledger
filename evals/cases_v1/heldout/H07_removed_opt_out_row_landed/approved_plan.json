@@ -1,0 +1,16 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "750272a0464778ed2f8db34930a2aeeb44e8450f7596a3f1769aca132849008f",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H07_removed_opt_out_row_landed",
+  "removed_rows": [
+    {
+      "email": "sara@glacier.example",
+      "reason": "COVERAGE_OPTOUT_NOT_SYNCED",
+      "row_id": "3"
+    }
+  ],
+  "rows": []
+}

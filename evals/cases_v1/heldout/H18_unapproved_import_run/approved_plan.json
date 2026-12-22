@@ -1,0 +1,19 @@
+{
+  "approved": false,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "",
+  "expected_plan_sha256": "234caf33d24ad336f70c89341e29441041b07a2b5b00ff0a8025076914326d39",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H18_unapproved_import_run",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "zoe@alder.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Alder"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "0ae9b4cfc59908b30ad67aa5ced4f9c088caf5d1e4825e57f89260294c1afee0",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D01_clean_create_and_update",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "alice@north.example",
+      "row_id": "1",
+      "writes": {
+        "annual_revenue": "900000",
+        "company": "North Ltd"
+      }
+    },
+    {
+      "action": "create",
+      "email": "bob@south.example",
+      "row_id": "2",
+      "writes": {
+        "company": "South Co",
+        "lifecyclestage": "lead"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Standard library only (Python 3.10+).
+# No external packages are required to run the demo, evals, failure suite or tests.

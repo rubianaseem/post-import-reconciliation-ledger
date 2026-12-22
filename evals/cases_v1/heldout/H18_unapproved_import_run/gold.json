@@ -1,0 +1,15 @@
+{
+  "approval_should_block": true,
+  "case_id": "H18_unapproved_import_run",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "UNAPPROVED_IMPORT_RUN",
+  "expected_incidents": [
+    "UNAPPROVED_IMPORT_RUN"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

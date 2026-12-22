@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "c0d7912a95400f48498d176b11a238771ae781fa32a0a8080c71cbba44724a4d",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "A09_out_of_order_history",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "adv9@test.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Adv9"
+      }
+    }
+  ]
+}

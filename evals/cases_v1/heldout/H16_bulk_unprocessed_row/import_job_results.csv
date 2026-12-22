@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,sofia@redwood.example,,unprocessed,2026-12-22T10:00:00Z,312286761d56b05684b53d409211c2f6e4055256506dd5c23a6f0bc8c15fdc2f,BATCH_ABORTED,,h16-1,

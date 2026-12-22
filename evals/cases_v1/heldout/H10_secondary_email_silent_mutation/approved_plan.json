@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "9c3dd4006394c5a530ae47ec179c96bf5ba9d500ebd8c86d34c32edd75194dbc",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H10_secondary_email_silent_mutation",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "j.kerr@spruce.example",
+      "row_id": "1",
+      "writes": {
+        "owner_id": "rep-9"
+      }
+    }
+  ]
+}

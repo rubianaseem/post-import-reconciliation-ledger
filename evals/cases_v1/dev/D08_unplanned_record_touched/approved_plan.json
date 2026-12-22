@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "a99f2b28c2a831503e10b18b46ee37455c820298139a85f995712a44dd18de09",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D08_unplanned_record_touched",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "jay@eps.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Eps"
+      }
+    }
+  ]
+}

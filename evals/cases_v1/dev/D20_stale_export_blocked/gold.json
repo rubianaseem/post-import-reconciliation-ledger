@@ -1,0 +1,11 @@
+{
+  "approval_should_block": true,
+  "case_id": "D20_stale_export_blocked",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "STALE_EXPORT",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "dev"
+}

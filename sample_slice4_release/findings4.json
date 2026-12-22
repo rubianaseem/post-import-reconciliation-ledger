@@ -1,0 +1,32 @@
+[
+  {
+    "code": "COVERAGE_OPTOUT_NOT_SYNCED",
+    "detail": "Salesforce Lead is opted out; this contact is not syncing with HubSpot, so the opt-out will not arrive until first sync; row held",
+    "layer": "lead_coverage",
+    "property": "hs_email_optout",
+    "row": 1,
+    "severity": "high"
+  },
+  {
+    "code": "COVERAGE_OPTOUT_NOT_SYNCED",
+    "detail": "Salesforce Lead is opted out; this contact is not syncing with HubSpot, so the opt-out will not arrive until first sync; row held",
+    "layer": "lead_coverage",
+    "property": "hs_email_optout",
+    "row": 4,
+    "severity": "high"
+  },
+  {
+    "code": "DEPENDENCY_NEW_SINCE_LOCAL_FILE",
+    "detail": "list ls-303 'Headcount over 200' exists at the source but not in the reviewed local file; references numemployees",
+    "property": "numemployees",
+    "row": null,
+    "severity": "medium"
+  },
+  {
+    "code": "DEPENDENCY_NEW_SINCE_LOCAL_FILE",
+    "detail": "workflow wf-106 'Revenue tier routing' exists at the source but not in the reviewed local file; references annual_revenue",
+    "property": "annual_revenue",
+    "row": null,
+    "severity": "medium"
+  }
+]

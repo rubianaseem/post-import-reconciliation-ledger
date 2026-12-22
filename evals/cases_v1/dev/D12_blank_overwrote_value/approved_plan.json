@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "5df3806c80d6c5c6637cd84b797ac55370301c423e32764e02e33a1a9a4d6b46",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D12_blank_overwrote_value",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "nina@iota.example",
+      "row_id": "1",
+      "writes": {
+        "country": "france"
+      }
+    }
+  ]
+}

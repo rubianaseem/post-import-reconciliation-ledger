@@ -1,0 +1,16 @@
+{
+  "approval_should_block": false,
+  "case_id": "D16_restore_window_expired",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "BLANK_OVERWROTE_VALUE",
+    "RESTORE_WINDOW_EXPIRED"
+  ],
+  "expected_proposals": [
+    "export_reimport_remediation"
+  ],
+  "notes": "",
+  "split": "dev"
+}

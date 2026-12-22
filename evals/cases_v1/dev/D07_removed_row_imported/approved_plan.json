@@ -1,0 +1,25 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "e29b70dd521340f340ee3d3af60c096aebb57a3aaf13420e3b1d7e6f32e97bbd",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D07_removed_row_imported",
+  "removed_rows": [
+    {
+      "email": "ian@delta.example",
+      "reason": "COVERAGE_OPTOUT_NOT_SYNCED",
+      "row_id": "2"
+    }
+  ],
+  "rows": [
+    {
+      "action": "update",
+      "email": "hana@delta.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Delta UK"
+      }
+    }
+  ]
+}

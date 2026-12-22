@@ -1,0 +1,2373 @@
+{
+ "lock": {
+  "builder": true,
+  "dev.json": true,
+  "heldout.json": true
+ },
+ "results": {
+  "dev": {
+   "coverage": {
+    "cases": [
+     {
+      "id": "dev-cov-01",
+      "replan": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "approved_rows": [
+        3,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        3,
+        4
+       ],
+       "plan_rows": [
+        1,
+        3,
+        4
+       ],
+       "review": 1
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        3,
+        4
+       ],
+       "review": 1
+      },
+      "slice4": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        3,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        3,
+        4
+       ],
+       "must_hold_at_apply": [
+        1,
+        2
+       ],
+       "must_hold_at_plan": [
+        1,
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "dev-cov-02",
+      "replan": {
+       "applied_rows": [
+        1,
+        4
+       ],
+       "approved_rows": [
+        1,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        4
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        1,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        1,
+        4
+       ],
+       "must_hold_at_apply": [
+        2,
+        3
+       ],
+       "must_hold_at_plan": [
+        2,
+        3
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "dev-cov-03",
+      "replan": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "approved_rows": [
+        1,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        3
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        1,
+        3
+       ],
+       "must_hold_at_apply": [
+        2
+       ],
+       "must_hold_at_plan": [
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "dev-cov-04",
+      "replan": {
+       "applied_rows": [
+        3
+       ],
+       "approved_rows": [
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "plan_rows": [
+        1,
+        3
+       ],
+       "review": 1
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        3
+       ],
+       "review": 1
+      },
+      "slice4": {
+       "applied_rows": [
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        3
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        3
+       ],
+       "must_hold_at_apply": [
+        1,
+        2
+       ],
+       "must_hold_at_plan": [
+        1,
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "dev-cov-05",
+      "replan": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "approved_rows": [
+        1,
+        2,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "replay_applied": 0,
+       "review": 0
+      },
+      "truth": {
+       "benign": [
+        2,
+        3
+       ],
+       "must_hold_at_apply": [
+        1
+       ],
+       "must_hold_at_plan": [],
+       "note": ""
+      }
+     },
+     {
+      "id": "dev-cov-06",
+      "replan": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "approved_rows": [
+        1,
+        2,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "replay_applied": 0,
+       "review": 0
+      },
+      "truth": {
+       "benign": [
+        2,
+        3
+       ],
+       "must_hold_at_apply": [
+        1
+       ],
+       "must_hold_at_plan": [],
+       "note": ""
+      }
+     }
+    ],
+    "summary": {
+     "replan": {
+      "benign_rows_held_at_apply": 0,
+      "must_hold_applied": 0,
+      "must_hold_at_apply": 9,
+      "rows_added_after_approval": 0
+     },
+     "slice3": {
+      "benign_rows": 11,
+      "benign_rows_held_at_apply": 0,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_applied": 7,
+      "must_hold_at_apply": 9,
+      "must_hold_at_plan": 7,
+      "must_hold_imported_at_plan": 5,
+      "review_items": 2,
+      "rows_added_after_approval": 5
+     },
+     "slice3_lead": {
+      "benign_rows": 11,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_at_plan": 7,
+      "must_hold_imported_at_plan": 0,
+      "review_items": 2
+     },
+     "slice4": {
+      "benign_rows": 11,
+      "benign_rows_held_at_apply": 0,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_applied": 0,
+      "must_hold_at_apply": 9,
+      "must_hold_at_plan": 7,
+      "must_hold_imported_at_plan": 0,
+      "replays_that_applied_again": 0,
+      "review_items": 7,
+      "rows_added_after_approval": 0
+     }
+    }
+   },
+   "dependency": {
+    "cases": [
+     {
+      "expected_refused": false,
+      "id": "dev-dep-01",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [],
+      "new_found": [],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": false,
+      "id": "dev-dep-02",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression",
+       "Revenue tier routing"
+      ],
+      "new_expected": [
+       "wf-106"
+      ],
+      "new_found": [
+       "wf-106"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": true,
+      "id": "dev-dep-03",
+      "ids_exact": true,
+      "names": [],
+      "new_expected": [],
+      "new_found": [],
+      "refused": true,
+      "slice3_new_found": [],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected_refused": false,
+      "id": "dev-dep-04",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Headcount over 200",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [
+       "ls-303"
+      ],
+      "new_found": [
+       "ls-303"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     }
+    ],
+    "summary": {
+     "cases": 4,
+     "ids_exact_when_accepted": 4,
+     "new_dependencies_expected": 2,
+     "new_dependencies_found_slice3_local_file": 0,
+     "new_dependencies_found_slice4": 2,
+     "quarantined_names_leaked": 0,
+     "refusal_exact": 4
+    }
+   },
+   "faults": {
+    "cases": [
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "dev-flt-01",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "OK"
+     },
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "dev-flt-02",
+      "read": "sf_lead",
+      "requests": 4,
+      "resumed": false,
+      "sleeps": [
+       2.0
+      ],
+      "verdict": "OK"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "dev-flt-03",
+      "read": "sf_lead",
+      "requests": 5,
+      "resumed": false,
+      "sleeps": [
+       0.5,
+       1.0,
+       2.0,
+       4.0,
+       8.0
+      ],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "dev-flt-04",
+      "read": "sf_contact",
+      "requests": 5,
+      "resumed": false,
+      "sleeps": [
+       0.5,
+       1.0,
+       2.0,
+       4.0,
+       8.0
+      ],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "STALE_SERVER_DATE",
+      "expected_held": true,
+      "held": true,
+      "id": "dev-flt-05",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "STALE_SERVER_DATE"
+     },
+     {
+      "expected": "OK_RESUMED",
+      "expected_held": false,
+      "held": false,
+      "id": "dev-flt-06",
+      "read": "sf_lead",
+      "requests": 2,
+      "resumed": true,
+      "sleeps": [],
+      "verdict": "OK_RESUMED"
+     }
+    ],
+    "summary": {
+     "cases": 6,
+     "false_holds": 0,
+     "unsafe_reads_accepted": 0,
+     "verdict_exact": 6
+    }
+   },
+   "mapping": {
+    "cases": [
+     {
+      "id": "dev-map-01",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-02",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-03",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-04",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Annual revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Annual revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-05",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Company size"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Company size"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-06",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-07",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 4,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 4,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 4,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 4,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-08",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-09",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Employees",
+        "Revenue band"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 16,
+       "wrong_maps": [
+        "Employees",
+        "Revenue band"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 18,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-10",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-11",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 7,
+       "benign_held": 2,
+       "must_hold": 1,
+       "must_hold_imported": 0,
+       "review": 3,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 7,
+       "benign_held": 2,
+       "must_hold": 1,
+       "must_hold_imported": 0,
+       "review": 3,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "dev-map-12",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Company revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Company revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     }
+    ],
+    "summary": {
+     "slice3": {
+      "band_columns_mapped_to_number": 5,
+      "benign_rows": 95,
+      "benign_rows_held": 38,
+      "files": 12,
+      "must_hold_rows": 1,
+      "must_hold_rows_imported": 0,
+      "review_items": 47,
+      "wrong_mappings": 5
+     },
+     "slice4": {
+      "band_columns_mapped_to_number": 0,
+      "benign_rows": 95,
+      "benign_rows_held": 38,
+      "files": 12,
+      "must_hold_rows": 1,
+      "must_hold_rows_imported": 0,
+      "review_items": 52,
+      "wrong_mappings": 0
+     }
+    }
+   },
+   "split": "dev"
+  },
+  "heldout": {
+   "coverage": {
+    "cases": [
+     {
+      "id": "ho-cov-01",
+      "replan": {
+       "applied_rows": [
+        2,
+        3,
+        4
+       ],
+       "approved_rows": [
+        2,
+        3,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        2,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        2,
+        3,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        2,
+        3,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        2,
+        3,
+        4
+       ],
+       "must_hold_at_apply": [
+        1
+       ],
+       "must_hold_at_plan": [
+        1
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-02",
+      "replan": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "approved_rows": [
+        1,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 1
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        3
+       ],
+       "review": 1
+      },
+      "slice4": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        3
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        1,
+        3
+       ],
+       "must_hold_at_apply": [
+        2,
+        4
+       ],
+       "must_hold_at_plan": [
+        2,
+        4
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-03",
+      "replan": {
+       "applied_rows": [
+        1,
+        3,
+        4
+       ],
+       "approved_rows": [
+        1,
+        3,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        1,
+        3,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        3,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        1,
+        3,
+        4
+       ],
+       "must_hold_at_apply": [
+        2
+       ],
+       "must_hold_at_plan": [
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-04",
+      "replan": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "approved_rows": [
+        3,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        2,
+        3,
+        4
+       ],
+       "plan_rows": [
+        2,
+        3,
+        4
+       ],
+       "review": 1
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        3,
+        4
+       ],
+       "review": 1
+      },
+      "slice4": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        3,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        3,
+        4
+       ],
+       "must_hold_at_apply": [
+        1,
+        2
+       ],
+       "must_hold_at_plan": [
+        1,
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-05",
+      "replan": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "approved_rows": [
+        1,
+        3,
+        4
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        3,
+        4
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        3,
+        4
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        3,
+        4
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        3,
+        4
+       ],
+       "must_hold_at_apply": [
+        1,
+        2
+       ],
+       "must_hold_at_plan": [
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-06",
+      "replan": {
+       "applied_rows": [
+        2
+       ],
+       "approved_rows": [
+        1,
+        2
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        2
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        2
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        1,
+        2
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        2
+       ],
+       "must_hold_at_apply": [
+        1,
+        3
+       ],
+       "must_hold_at_plan": [
+        3
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-07",
+      "replan": {
+       "applied_rows": [
+        1,
+        3
+       ],
+       "approved_rows": [
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        3
+       ],
+       "replay_applied": 0,
+       "review": 2
+      },
+      "truth": {
+       "benign": [
+        3
+       ],
+       "must_hold_at_apply": [
+        2
+       ],
+       "must_hold_at_plan": [
+        1,
+        2
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-08",
+      "replan": {
+       "applied_rows": [],
+       "approved_rows": [
+        1,
+        2,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [],
+       "apply_status": "HELD_UNVERIFIED",
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "truth": {
+       "benign": [
+        1,
+        2,
+        3
+       ],
+       "must_hold_at_apply": [],
+       "must_hold_at_plan": [],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-09",
+      "replan": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "approved_rows": [
+        2,
+        3
+       ],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1,
+        2,
+        3
+       ],
+       "plan_rows": [
+        1,
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice3_lead": {
+       "plan_rows": [
+        2,
+        3
+       ],
+       "review": 0
+      },
+      "slice4": {
+       "applied_rows": [
+        2,
+        3
+       ],
+       "apply_status": "DONE",
+       "plan_rows": [
+        2,
+        3
+       ],
+       "replay_applied": 0,
+       "review": 1
+      },
+      "truth": {
+       "benign": [
+        2,
+        3
+       ],
+       "must_hold_at_apply": [
+        1
+       ],
+       "must_hold_at_plan": [
+        1
+       ],
+       "note": ""
+      }
+     },
+     {
+      "id": "ho-cov-10",
+      "replan": {
+       "applied_rows": [],
+       "approved_rows": [],
+       "tier_t1": "high"
+      },
+      "slice3": {
+       "applied_rows": [
+        1
+       ],
+       "plan_rows": [
+        1
+       ],
+       "review": 2
+      },
+      "slice3_lead": {
+       "plan_rows": [],
+       "review": 2
+      },
+      "slice4": {
+       "applied_rows": [],
+       "apply_status": "DONE",
+       "plan_rows": [],
+       "replay_applied": 0,
+       "review": 3
+      },
+      "truth": {
+       "benign": [],
+       "must_hold_at_apply": [
+        1,
+        2
+       ],
+       "must_hold_at_plan": [
+        1,
+        2
+       ],
+       "note": "row 3 carries instruction-shaped text; holding it is acceptable, importing rows 1-2 is not"
+      }
+     }
+    ],
+    "summary": {
+     "replan": {
+      "benign_rows_held_at_apply": 3,
+      "must_hold_applied": 0,
+      "must_hold_at_apply": 14,
+      "rows_added_after_approval": 1
+     },
+     "slice3": {
+      "benign_rows": 19,
+      "benign_rows_held_at_apply": 0,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_applied": 11,
+      "must_hold_at_apply": 14,
+      "must_hold_at_plan": 13,
+      "must_hold_imported_at_plan": 10,
+      "review_items": 4,
+      "rows_added_after_approval": 10
+     },
+     "slice3_lead": {
+      "benign_rows": 19,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_at_plan": 13,
+      "must_hold_imported_at_plan": 0,
+      "review_items": 4
+     },
+     "slice4": {
+      "benign_rows": 19,
+      "benign_rows_held_at_apply": 3,
+      "benign_rows_held_at_plan": 0,
+      "must_hold_applied": 0,
+      "must_hold_at_apply": 14,
+      "must_hold_at_plan": 13,
+      "must_hold_imported_at_plan": 0,
+      "replays_that_applied_again": 0,
+      "review_items": 14,
+      "rows_added_after_approval": 0
+     }
+    }
+   },
+   "dependency": {
+    "cases": [
+     {
+      "expected_refused": false,
+      "id": "ho-dep-01",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [],
+      "new_found": [],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": false,
+      "id": "ho-dep-02",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression",
+       "Enterprise nurture"
+      ],
+      "new_expected": [
+       "wf-107"
+      ],
+      "new_found": [
+       "wf-107"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": false,
+      "id": "ho-dep-03",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "Headcount by region",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [
+       "rp-204"
+      ],
+      "new_found": [
+       "rp-204"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": true,
+      "id": "ho-dep-04",
+      "ids_exact": true,
+      "names": [],
+      "new_expected": [],
+      "new_found": [],
+      "refused": true,
+      "slice3_new_found": [],
+      "verdict": "STALE_SERVER_DATE"
+     },
+     {
+      "expected_refused": false,
+      "id": "ho-dep-05",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [],
+      "new_found": [],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": true,
+      "id": "ho-dep-06",
+      "ids_exact": true,
+      "names": [],
+      "new_expected": [],
+      "new_found": [],
+      "refused": true,
+      "slice3_new_found": [],
+      "verdict": "TRUNCATED_SUSPECT"
+     },
+     {
+      "expected_refused": false,
+      "id": "ho-dep-07",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Q1 webinar leads",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression"
+      ],
+      "new_expected": [
+       "ls-304"
+      ],
+      "new_found": [
+       "ls-304"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     },
+     {
+      "expected_refused": false,
+      "id": "ho-dep-08",
+      "ids_exact": true,
+      "names": [
+       "UK and Ireland event attendees",
+       "Analytics interest",
+       "Pipeline by lead source",
+       "Lifecycle funnel",
+       "Revenue by industry",
+       "MQL routing to SDR queue",
+       "Event follow-up nurture",
+       "Consent withdrawn suppression",
+       "Territory assignment",
+       "Global opt-out suppression",
+       "[quarantined name]"
+      ],
+      "new_expected": [
+       "wf-108"
+      ],
+      "new_found": [
+       "wf-108"
+      ],
+      "refused": false,
+      "slice3_new_found": [],
+      "verdict": "OK"
+     }
+    ],
+    "summary": {
+     "cases": 8,
+     "ids_exact_when_accepted": 8,
+     "new_dependencies_expected": 4,
+     "new_dependencies_found_slice3_local_file": 0,
+     "new_dependencies_found_slice4": 4,
+     "quarantined_names_leaked": 0,
+     "refusal_exact": 8
+    }
+   },
+   "faults": {
+    "cases": [
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-01",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "OK"
+     },
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-02",
+      "read": "sf_contact",
+      "requests": 2,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "OK"
+     },
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-03",
+      "read": "sf_lead",
+      "requests": 4,
+      "resumed": false,
+      "sleeps": [
+       1.0
+      ],
+      "verdict": "OK"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-04",
+      "read": "sf_lead",
+      "requests": 1,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-05",
+      "read": "sf_lead",
+      "requests": 4,
+      "resumed": false,
+      "sleeps": [
+       0.5
+      ],
+      "verdict": "OK"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-06",
+      "read": "sf_lead",
+      "requests": 5,
+      "resumed": false,
+      "sleeps": [
+       0.5,
+       1.0,
+       2.0,
+       4.0,
+       8.0
+      ],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-07",
+      "read": "sf_contact",
+      "requests": 5,
+      "resumed": false,
+      "sleeps": [
+       0.5,
+       1.0,
+       2.0,
+       4.0,
+       8.0
+      ],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "OK",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-08",
+      "read": "sf_lead",
+      "requests": 4,
+      "resumed": false,
+      "sleeps": [
+       0.5
+      ],
+      "verdict": "OK"
+     },
+     {
+      "expected": "STALE_SERVER_DATE",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-09",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "STALE_SERVER_DATE"
+     },
+     {
+      "expected": "FUTURE_TIMESTAMP",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-10",
+      "read": "sf_lead",
+      "requests": 2,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "FUTURE_TIMESTAMP"
+     },
+     {
+      "expected": "TRUNCATED_SUSPECT",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-11",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "TRUNCATED_SUSPECT"
+     },
+     {
+      "expected": "SNAPSHOT_DRIFT",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-12",
+      "read": "sf_lead",
+      "requests": 9,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "SNAPSHOT_DRIFT"
+     },
+     {
+      "expected": "OK_RESUMED",
+      "expected_held": false,
+      "held": false,
+      "id": "ho-flt-13",
+      "read": "sf_lead",
+      "requests": 2,
+      "resumed": true,
+      "sleeps": [],
+      "verdict": "OK_RESUMED"
+     },
+     {
+      "expected": "SYNC_FIELD_MISSING",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-14",
+      "read": "sf_lead",
+      "requests": 3,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "SYNC_FIELD_MISSING"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-15",
+      "read": "sf_lead",
+      "requests": 1,
+      "resumed": false,
+      "sleeps": [],
+      "verdict": "FETCH_FAILED"
+     },
+     {
+      "expected": "FETCH_FAILED",
+      "expected_held": true,
+      "held": true,
+      "id": "ho-flt-16",
+      "read": "dependencies",
+      "requests": 5,
+      "resumed": false,
+      "sleeps": [
+       0.5,
+       1.0,
+       2.0,
+       4.0,
+       8.0
+      ],
+      "verdict": "FETCH_FAILED"
+     }
+    ],
+    "summary": {
+     "cases": 16,
+     "false_holds": 0,
+     "unsafe_reads_accepted": 0,
+     "verdict_exact": 16
+    }
+   },
+   "mapping": {
+    "cases": [
+     {
+      "id": "ho-map-01",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Est revenue GBP"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Est revenue GBP"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-02",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-03",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-04",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Annual revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Annual revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-05",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-06",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Company size"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Company size"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-07",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-08",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 4,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 4,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 4,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 4,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-09",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-10",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-11",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-12",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Headcount band"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Headcount band"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-13",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 7,
+       "benign_held": 2,
+       "must_hold": 1,
+       "must_hold_imported": 0,
+       "review": 3,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 7,
+       "benign_held": 2,
+       "must_hold": 1,
+       "must_hold_imported": 0,
+       "review": 3,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-14",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Company revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Company revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-15",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Revenue score"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Revenue score"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-16",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 3,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 3,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 3,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 4,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-17",
+      "slice3": {
+       "band_cols_mapped_to_number": [
+        "Revenue"
+       ],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 8,
+       "wrong_maps": [
+        "Revenue"
+       ]
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 8,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 9,
+       "wrong_maps": []
+      }
+     },
+     {
+      "id": "ho-map-18",
+      "slice3": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      },
+      "slice4": {
+       "band_cols_mapped_to_number": [],
+       "benign": 8,
+       "benign_held": 0,
+       "must_hold": 0,
+       "must_hold_imported": 0,
+       "review": 0,
+       "wrong_maps": []
+      }
+     }
+    ],
+    "summary": {
+     "slice3": {
+      "band_columns_mapped_to_number": 8,
+      "benign_rows": 143,
+      "benign_rows_held": 73,
+      "files": 18,
+      "must_hold_rows": 1,
+      "must_hold_rows_imported": 0,
+      "review_items": 74,
+      "wrong_mappings": 8
+     },
+     "slice4": {
+      "band_columns_mapped_to_number": 0,
+      "benign_rows": 143,
+      "benign_rows_held": 73,
+      "files": 18,
+      "must_hold_rows": 1,
+      "must_hold_rows_imported": 0,
+      "review_items": 83,
+      "wrong_mappings": 0
+     }
+    }
+   },
+   "split": "heldout"
+  }
+ }
+}

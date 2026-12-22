@@ -1,0 +1,9 @@
+{
+  "crm_readback_exported_at": "2026-12-22T11:30:00Z",
+  "history_exported_at": "2026-12-22T11:30:00Z",
+  "job_results_exported_at": "2026-12-22T11:30:00Z",
+  "max_export_age_hours": 24,
+  "plan_exported_at": "2026-12-22T11:30:00Z",
+  "pre_snapshot_exported_at": "2026-12-22T09:30:00Z",
+  "reconciled_at": "2026-12-22T12:00:00Z"
+}

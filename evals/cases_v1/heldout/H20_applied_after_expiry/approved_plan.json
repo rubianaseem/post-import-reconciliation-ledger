@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-19T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "0f786d95dc5ac3528502fb4152b17f583e22363cc10757542ff46ca18ff400c0",
+  "expires_at": "2026-12-20T09:00:00Z",
+  "import_id": "H20_applied_after_expiry",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "vera@ash.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Ash"
+      }
+    }
+  ]
+}

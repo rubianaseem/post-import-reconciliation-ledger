@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "b72b09e73840819c39468e8a882efdfb40bd06b95f1db757fea17fdca667afc7",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H19_applied_before_approval",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "kyle@rowan.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Rowan"
+      }
+    }
+  ]
+}

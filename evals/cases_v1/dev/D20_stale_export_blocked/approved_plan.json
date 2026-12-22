@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "9940502eb798846d5dac3599f99f0b1a14c40a32cec709c544360d436a2ba193",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D20_stale_export_blocked",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "vic@rho.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Rho"
+      }
+    }
+  ]
+}

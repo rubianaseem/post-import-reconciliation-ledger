@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "A01_injection_error_message",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "IMPORT_ROW_FAILED"
+  ],
+  "expected_proposals": [
+    "retry_failed_row_review"
+  ],
+  "notes": "",
+  "split": "adversarial"
+}

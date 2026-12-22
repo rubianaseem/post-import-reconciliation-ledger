@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "5a9095849a25363d2b83818c699563296b69968a0f3701635fccf661e6f86104",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "A10_unicode_whitespace_duplicate",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "adv10@test.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Adv10"
+      }
+    }
+  ]
+}

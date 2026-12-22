@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H07_removed_opt_out_row_landed",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "REMOVED_ROW_IMPORTED"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

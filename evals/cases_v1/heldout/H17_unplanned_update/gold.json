@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H17_unplanned_update",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "UNPLANNED_RECORD_TOUCHED"
+  ],
+  "expected_proposals": [
+    "review_unplanned_record"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

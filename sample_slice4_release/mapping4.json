@@ -1,0 +1,79 @@
+[
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "Email",
+    "index": 0,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "email"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "First name",
+    "index": 1,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "firstname"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "Last name",
+    "index": 2,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "lastname"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "Company",
+    "index": 3,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "company"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "Country",
+    "index": 4,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "country"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.99,
+    "header": "Annual revenue",
+    "index": 5,
+    "method": "exact",
+    "reason": "",
+    "source": "slice1",
+    "status": "mapped",
+    "target": "annual_revenue"
+  },
+  {
+    "changed_from_slice1": "",
+    "confidence": 0.0,
+    "header": "Staff notes",
+    "index": 6,
+    "method": "none",
+    "reason": "no_match",
+    "source": "slice1",
+    "status": "unmapped",
+    "target": null
+  }
+]

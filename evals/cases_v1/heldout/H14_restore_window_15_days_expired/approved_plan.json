@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-07T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "b9ef452350f85f7dd1b6ae71eb74b7abb45ff0e9fc6a3236fd1c403e8aca7f62",
+  "expires_at": "2026-12-08T09:00:00Z",
+  "import_id": "H14_restore_window_15_days_expired",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "chloe@elm.example",
+      "row_id": "1",
+      "writes": {
+        "country": "canada"
+      }
+    }
+  ]
+}

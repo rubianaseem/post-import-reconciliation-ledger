@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H19_applied_before_approval",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "IMPORT_BEFORE_APPROVAL"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

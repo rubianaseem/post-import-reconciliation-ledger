@@ -1,0 +1,17 @@
+{
+ "_synthetic": "SYNTHETIC DATA. Workflow, list and report definitions served by the mock dependency connector.",
+ "dependencies": [
+  {"id": "wf-101", "type": "workflow", "name": "MQL routing to SDR queue", "references": [{"property": "lifecyclestage", "values": ["marketingqualifiedlead"]}, {"property": "region"}]},
+  {"id": "wf-102", "type": "workflow", "name": "Event follow-up nurture", "references": [{"property": "lead_source", "values": ["event", "webinar"]}, {"property": "event_attended_date"}]},
+  {"id": "wf-103", "type": "workflow", "name": "Consent withdrawn suppression", "references": [{"property": "marketing_consent", "values": ["withdrawn", "not_granted"]}]},
+  {"id": "wf-104", "type": "workflow", "name": "Territory assignment", "references": [{"property": "region"}, {"property": "country"}]},
+  {"id": "wf-105", "type": "workflow", "name": "Global opt-out suppression", "references": [{"property": "hs_email_optout", "values": ["true"]}]},
+  {"id": "wf-106", "type": "workflow", "name": "Revenue tier routing", "references": [{"property": "annual_revenue"}]},
+  {"id": "rp-201", "type": "report", "name": "Pipeline by lead source", "references": [{"property": "lead_source"}]},
+  {"id": "rp-202", "type": "report", "name": "Lifecycle funnel", "references": [{"property": "lifecyclestage"}]},
+  {"id": "rp-203", "type": "report", "name": "Revenue by industry", "references": [{"property": "industry"}, {"property": "annual_revenue"}]},
+  {"id": "ls-301", "type": "list", "name": "UK and Ireland event attendees", "references": [{"property": "country", "values": ["united_kingdom", "ireland"]}, {"property": "event_attended_date"}]},
+  {"id": "ls-302", "type": "list", "name": "Analytics interest", "references": [{"property": "product_interest", "values": ["analytics"]}]},
+  {"id": "ls-303", "type": "list", "name": "Headcount over 200", "references": [{"property": "numemployees"}]}
+ ]
+}

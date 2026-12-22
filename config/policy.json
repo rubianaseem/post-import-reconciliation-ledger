@@ -1,0 +1,48 @@
+{
+  "policy_version": "1.0",
+  "approval_ttl_hours": 24,
+  "max_export_age_hours": 24,
+  "hubspot_restore_window_days": 14,
+  "lifecycle_order": [
+    "subscriber",
+    "lead",
+    "marketingqualifiedlead",
+    "salesqualifiedlead",
+    "opportunity",
+    "customer",
+    "evangelist"
+  ],
+  "lifecycle_aliases": {
+    "mql": "marketingqualifiedlead",
+    "sql": "salesqualifiedlead",
+    "opp": "opportunity"
+  },
+  "protected_fields": [
+    "email_opt_out",
+    "lifecyclestage"
+  ],
+  "tracked_fields": [
+    "email_opt_out",
+    "lifecyclestage",
+    "company",
+    "lead_source",
+    "annual_revenue",
+    "industry",
+    "owner_id",
+    "country"
+  ],
+  "opt_out_true_values": [
+    "true",
+    "1",
+    "yes",
+    "opted_out",
+    "unsubscribed",
+    "suppressed"
+  ],
+  "opt_out_false_values": [
+    "false",
+    "0",
+    "no",
+    ""
+  ]
+}

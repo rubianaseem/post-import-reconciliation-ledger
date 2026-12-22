@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "349e8174a98b8c63cbdb72f821782a90cbda51e643c5d46829b0b2cbdcad8bea",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H11_secondary_email_no_change",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "l.wright@oak.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Oak Systems"
+      }
+    }
+  ]
+}

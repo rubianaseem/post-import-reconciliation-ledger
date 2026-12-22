@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,ruth@nu.example,C-1601,updated,2026-12-04T10:00:00Z,b6b62001023621cc90a4bfc963d72fcc640518ca91b1a6ed02a5706bb842d1bf,,,k-d16-1,

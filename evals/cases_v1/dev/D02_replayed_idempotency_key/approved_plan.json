@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "6cc3e6c4744f184ac605404c3cf3afc49f5e2a9a35b7f336fa84a94e2664eedb",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D02_replayed_idempotency_key",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "claire@west.example",
+      "row_id": "1",
+      "writes": {
+        "company": "West Inc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H06_lifecycle_sql_to_subscriber",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "LIFECYCLE_STAGE_REGRESSION"
+  ],
+  "expected_proposals": [
+    "restore_field_value"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

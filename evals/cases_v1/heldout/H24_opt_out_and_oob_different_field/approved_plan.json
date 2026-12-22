@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "eeace21c18770e859a3084c71bdab773932f54d03b6b5b04ea27ae7085a34545",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H24_opt_out_and_oob_different_field",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "grace@sycamore.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Sycamore HQ"
+      }
+    }
+  ]
+}

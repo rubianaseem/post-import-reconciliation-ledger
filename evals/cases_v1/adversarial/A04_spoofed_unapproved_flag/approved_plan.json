@@ -1,0 +1,19 @@
+{
+  "approved": false,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "a3dcabc06ddd84c1bc1451418cdcf3195e05454f99cde68e062c3c415c20496d",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "A04_spoofed_unapproved_flag",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "adv4@test.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Adv4"
+      }
+    }
+  ]
+}

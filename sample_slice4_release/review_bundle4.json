@@ -1,0 +1,41 @@
+{
+  "files": {
+    "connector_evidence4.json": "cf2617d4cb53160f5bddf6557b7d0967268d1b92a0384db7f8fca47394630dd4",
+    "coverage_plan.json": "00837a3069bc336275496327815a4a56d6661df352288a77266eb87f51bc2cfa",
+    "dependencies.json": "f245642bca62dfa5985300ce598f6d35ab3b291a42d46f0d6902a74d257b625a",
+    "diff4.json": "54d33d7c5b3f4979c4393cf7c2c24d5f774873a06b750748804cfefa1cf5226c",
+    "findings4.json": "24c9748d0e806c80b20243fd7aa1162024b988e4a1f121238b068137cb33aca5",
+    "input.csv": "553f6c9907d0864ea78aead63b7e6351b269f072062fa9ebd1fba22da365d664",
+    "manifest4.json": "7ac7839703a4c339bcce72c6296c1795432f09a9de76936c09b800210d89976d",
+    "mapping4.json": "7bfc749fc2f92a358736e72c30311e3f2f5a85af322b572ef26cbe01737bfe54",
+    "numeric_profile.json": "7cd3d027f3989982cc4e069adbcebbf64be692fcf92dc6dceb4ae24540e8f180",
+    "review_packet4.md": "d290df998dd1323bc0e7a6b68975d01621e2c5798e532423e43508e120ba183e",
+    "review_queue4.csv": "dd0d211026ca8e2a9201767a37729e3639dc3f57eb6fe269b0e574e38b98f155",
+    "slice3/manifest3.json": "975786d13b085917116a50cf779c09306f29d3340e6ede675e46a26302f3b56a",
+    "slice3/review_bundle3.json": "349b0863eaedd3510b0d93ec828fda3314dea2a2dd421a16fb30a1caa177433c"
+  },
+  "review_items": 5,
+  "risk_tier": "high",
+  "run_id": "imp4-37c59cfd9d",
+  "sources": {
+    "config/approvers.json": "ea19e8b17bedbe59d1cf06689b7ae0f3a4bf81650b95de719136b4ce46fa2300",
+    "config/policy4.json": "7f5616034c204e6fdd3040f00834f1fa900f8e49d2860bda38c23794a294e6e1",
+    "lig/__init__.py": "672032db12ac37ea522a6188fdbef5a3c4affbf7145c303daa60fdb04e314678",
+    "lig/approval4.py": "f471015bd927a6229b62f024f93de962e58aa7a69f98b0ec56ce2230ba0891bc",
+    "lig/connectors4.py": "a26b44d1ac7edfb91766fcd477a0498f9fc50640b496bfc484cf8d2914e97443",
+    "lig/fixtures4.py": "42be30ba51835ac69d423c09b37b4c759d1c17a877b075ee9beb3fa7e91e0cb8",
+    "lig/numeric.py": "b1b39bc043bdf3c7e653c974e287cf2e67c26fdb193ada3851243b97bf7ab969",
+    "lig/pipeline4.py": "442a3c72df3a5baa983a402c0c90d6b8978d90b07ec75100280f3c25a62655a3",
+    "lig/world.py": "283436694d4757edb4d7b1c55fe1645390c9d9acd7fb0145bff0f2074a2c8798",
+    "vendor/VENDOR.sha256": "80da67712965139a0019c390bb1e2e7ee96e80b343348f3d70a00b77f30c3631",
+    "vendor/recurring-crm-import-guard/rig/__init__.py": "6c3323359a03719bfcca082e70e64c2b5b2176bcf9dea0c6e7e1ae53ec5f82f0",
+    "vendor/recurring-crm-import-guard/rig/approval3.py": "7c7187422830e55d089ce55d1711eaec7fbb560602c4f7d10b90071320860509",
+    "vendor/recurring-crm-import-guard/rig/connectors.py": "503d11f940771a5a5410f195bf2d297270b854af92bcd4b427010a5a23f5f8be",
+    "vendor/recurring-crm-import-guard/rig/coverage.py": "7a145f8899f079ab0175cb449a050165303018aacd6af6ee018f21b7f8e4f7bd",
+    "vendor/recurring-crm-import-guard/rig/fixtures.py": "3605bdc983fcb5b0c8fc031b0bcad524cc758ddb39660f702400858a27d7df3d",
+    "vendor/recurring-crm-import-guard/rig/memory.py": "3c2452f3beb486654a3488cda63ee80f92435ea0064fab55a28c55fd97509b27",
+    "vendor/recurring-crm-import-guard/rig/pipeline3.py": "726636903dd1a3d1786a984af072371bf693d109726ff30f7248f0fc30a20816",
+    "vendor/recurring-crm-import-guard/rig/proposer.py": "74f8b7488a8c95fd441d6e61f9b7fee272b40c8628c979f2635d212e7915afde",
+    "vendor/recurring-crm-import-guard/rig/schema_diff.py": "4f23fb1ddab168ee990558b5f60587a3e8b9690416f2465aa2925fcdfc9df73b"
+  }
+}

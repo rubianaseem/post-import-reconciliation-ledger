@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-04T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "b6b62001023621cc90a4bfc963d72fcc640518ca91b1a6ed02a5706bb842d1bf",
+  "expires_at": "2026-12-05T09:00:00Z",
+  "import_id": "D16_restore_window_expired",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "ruth@nu.example",
+      "row_id": "1",
+      "writes": {
+        "country": "spain"
+      }
+    }
+  ]
+}

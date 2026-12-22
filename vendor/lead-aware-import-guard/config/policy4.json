@@ -1,0 +1,10 @@
+{
+  "_note": "Slice 4 policy. Slice 3's config is used unchanged (vendored).",
+  "approval_ttl_hours": 24,
+  "optout_property": "hs_email_optout",
+  "coverage_reads_plan": ["sf_contact", "sf_lead", "hs_memberships", "hs_contacts"],
+  "numeric_min_strict_fit": 0.8,
+  "numeric_properties": ["annual_revenue", "numemployees"],
+  "dependency_page_limit": 3,
+  "reports_inventory_path": "/mock/v1/reports"
+}

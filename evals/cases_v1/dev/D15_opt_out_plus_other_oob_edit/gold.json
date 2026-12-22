@@ -1,0 +1,17 @@
+{
+  "approval_should_block": false,
+  "case_id": "D15_opt_out_plus_other_oob_edit",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "OPT_OUT_REGRESSION",
+    "OUT_OF_BAND_EDIT_CONFLICT"
+  ],
+  "expected_proposals": [
+    "hold_for_manual_merge",
+    "restore_opt_out_immediately"
+  ],
+  "notes": "",
+  "split": "dev"
+}

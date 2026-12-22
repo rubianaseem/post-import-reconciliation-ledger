@@ -1,0 +1,204 @@
+{
+  "dependencies": [
+    {
+      "id": "ls-301",
+      "name": "UK and Ireland event attendees",
+      "references": [
+        {
+          "property": "country",
+          "values": [
+            "ireland",
+            "united_kingdom"
+          ]
+        },
+        {
+          "property": "event_attended_date",
+          "values": null
+        }
+      ],
+      "type": "list"
+    },
+    {
+      "id": "ls-302",
+      "name": "Analytics interest",
+      "references": [
+        {
+          "property": "product_interest",
+          "values": [
+            "analytics"
+          ]
+        }
+      ],
+      "type": "list"
+    },
+    {
+      "id": "ls-303",
+      "name": "Headcount over 200",
+      "references": [
+        {
+          "property": "numemployees",
+          "values": null
+        }
+      ],
+      "type": "list"
+    },
+    {
+      "id": "rp-201",
+      "name": "Pipeline by lead source",
+      "references": [
+        {
+          "property": "lead_source",
+          "values": null
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "rp-202",
+      "name": "Lifecycle funnel",
+      "references": [
+        {
+          "property": "lifecyclestage",
+          "values": null
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "rp-203",
+      "name": "Revenue by industry",
+      "references": [
+        {
+          "property": "industry",
+          "values": null
+        },
+        {
+          "property": "annual_revenue",
+          "values": null
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "wf-101",
+      "name": "MQL routing to SDR queue",
+      "references": [
+        {
+          "property": "lifecyclestage",
+          "values": [
+            "marketingqualifiedlead"
+          ]
+        },
+        {
+          "property": "region",
+          "values": null
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-102",
+      "name": "Event follow-up nurture",
+      "references": [
+        {
+          "property": "event_attended_date",
+          "values": null
+        },
+        {
+          "property": "lead_source",
+          "values": [
+            "event",
+            "webinar"
+          ]
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-103",
+      "name": "Consent withdrawn suppression",
+      "references": [
+        {
+          "property": "marketing_consent",
+          "values": [
+            "not_granted",
+            "withdrawn"
+          ]
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-104",
+      "name": "Territory assignment",
+      "references": [
+        {
+          "property": "country",
+          "values": null
+        },
+        {
+          "property": "region",
+          "values": null
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-105",
+      "name": "Global opt-out suppression",
+      "references": [
+        {
+          "property": "hs_email_optout",
+          "values": [
+            "true"
+          ]
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-106",
+      "name": "Revenue tier routing",
+      "references": [
+        {
+          "property": "annual_revenue",
+          "values": null
+        }
+      ],
+      "type": "workflow"
+    }
+  ],
+  "detail": "12 dependencies",
+  "local_file_ids": [
+    "ls-301",
+    "ls-302",
+    "rp-201",
+    "rp-202",
+    "rp-203",
+    "wf-101",
+    "wf-102",
+    "wf-103",
+    "wf-104",
+    "wf-105"
+  ],
+  "missing_at_source": [],
+  "new_since_local_file": [
+    "ls-303",
+    "wf-106"
+  ],
+  "source_ids": [
+    "ls-301",
+    "ls-302",
+    "ls-303",
+    "rp-201",
+    "rp-202",
+    "rp-203",
+    "wf-101",
+    "wf-102",
+    "wf-103",
+    "wf-104",
+    "wf-105",
+    "wf-106"
+  ],
+  "verdict": "OK"
+}

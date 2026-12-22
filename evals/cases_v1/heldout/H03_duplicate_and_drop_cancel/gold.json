@@ -1,0 +1,17 @@
+{
+  "approval_should_block": false,
+  "case_id": "H03_duplicate_and_drop_cancel",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "APPROVED_ROW_NOT_IMPORTED",
+    "DUPLICATE_RECORD_CREATED"
+  ],
+  "expected_proposals": [
+    "merge_duplicate_review",
+    "retry_failed_row_review"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

@@ -1,0 +1,11 @@
+{
+  "approval_should_block": true,
+  "case_id": "A05_future_export_timestamp",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "FUTURE_EXPORT_TIME",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "adversarial"
+}

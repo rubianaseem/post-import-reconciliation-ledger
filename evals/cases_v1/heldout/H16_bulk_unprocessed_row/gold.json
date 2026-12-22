@@ -1,0 +1,15 @@
+{
+  "approval_should_block": false,
+  "case_id": "H16_bulk_unprocessed_row",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [
+    "IMPORT_ROW_UNPROCESSED"
+  ],
+  "expected_proposals": [
+    "retry_failed_row_review"
+  ],
+  "notes": "",
+  "split": "heldout"
+}

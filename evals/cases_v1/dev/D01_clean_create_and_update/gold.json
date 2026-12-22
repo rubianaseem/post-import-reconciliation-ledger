@@ -1,0 +1,11 @@
+{
+  "approval_should_block": false,
+  "case_id": "D01_clean_create_and_update",
+  "expect_dead_letters": 0,
+  "expect_replays": 0,
+  "expected_block_reason": "",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "dev"
+}

@@ -1,0 +1,67 @@
+{
+  "dependencies": {
+    "detail": "12 dependencies",
+    "diff": [],
+    "passes": 0,
+    "records": 12,
+    "requests": 12,
+    "resumed": false,
+    "server_time": "2026-12-15T09:00:00Z",
+    "sleeps": [],
+    "source": "dependencies",
+    "verdict": "OK",
+    "watermark": ""
+  },
+  "hs_contacts": {
+    "detail": "24 records in 8 page(s)",
+    "diff": [],
+    "passes": 1,
+    "records": 24,
+    "requests": 8,
+    "resumed": false,
+    "server_time": "2026-12-15T09:00:00Z",
+    "sleeps": [],
+    "source": "hs_contacts",
+    "verdict": "OK",
+    "watermark": "2026-11-20T10:00:00Z"
+  },
+  "hs_memberships": {
+    "detail": "3 records in 1 page(s)",
+    "diff": [],
+    "passes": 1,
+    "records": 3,
+    "requests": 1,
+    "resumed": false,
+    "server_time": "2026-12-15T09:00:00Z",
+    "sleeps": [],
+    "source": "hs_memberships",
+    "verdict": "OK",
+    "watermark": "2026-11-15T08:00:00Z"
+  },
+  "sf_contact": {
+    "detail": "4 records in 2 page(s)",
+    "diff": [],
+    "passes": 1,
+    "records": 4,
+    "requests": 2,
+    "resumed": false,
+    "server_time": "2026-12-15T09:00:00Z",
+    "sleeps": [],
+    "source": "sf_query",
+    "verdict": "OK",
+    "watermark": "2026-12-13T09:00:00Z"
+  },
+  "sf_lead": {
+    "detail": "4 Leads",
+    "diff": [],
+    "passes": 1,
+    "records": 4,
+    "requests": 2,
+    "resumed": false,
+    "server_time": "2026-12-15T09:00:00Z",
+    "sleeps": [],
+    "source": "sf_lead",
+    "verdict": "OK",
+    "watermark": "2026-12-13T09:00:00Z"
+  }
+}

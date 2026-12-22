@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "1c079c5d0df9ab151326e9f186cd05e1bf513ca4b353b0233d086ff754bf39ed",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "H08_blank_overwrote_revenue",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "felix@maple.example",
+      "row_id": "1",
+      "writes": {
+        "lead_source": "referral"
+      }
+    }
+  ]
+}

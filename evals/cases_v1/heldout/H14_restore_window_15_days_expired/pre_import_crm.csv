@@ -1,0 +1,2 @@
+record_id,email,alt_emails,lifecyclestage,email_opt_out,company,lead_source,annual_revenue,industry,owner_id,country,last_modified_by,last_modified_at,crm_note
+SF-140,chloe@elm.example,,lead,false,Elm Ltd,event,500000,software,rep-1,us,import-job,2026-12-22T10:00:00Z,

@@ -1,0 +1,9 @@
+# SYNTHETIC DATA. Partner list whose revenue and headcount columns hold bands, not numbers. No real people.
+Email,First name,Last name,Company,Country,Annual revenue,Company size
+tom.bennett@bluefin.example.com,Tom,Bennett,Bluefin,Ireland,GBP 1m-5m,11-50
+zara.ahmed@northwind.example.com,Zara,Ahmed,Northwind,United Kingdom,250k-500k,51-200
+ruth.evans@kestrel.example.com,Ruth,Evans,Kestrel,Germany,<1M,201-500
+ibrahim.khan@bluefin.example.com,Ibrahim,Khan,Bluefin,Ireland,10M+,1-10
+marta.nowak@kestrel.example.com,Marta,Nowak,Kestrel,Germany,£500k - £1m,500+
+priya.shah@kestrel.example.com,Priya,Shah,Kestrel,Germany,5-10m,1001-5000
+sofia.romero@lumen.example.com,Sofia,Romero,Lumen,Spain,GBP 1m-5m,11-50

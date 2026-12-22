@@ -1,0 +1,13 @@
+{
+  "contact_records": 4,
+  "lead_records": 4,
+  "stats": {
+    "hs_optout_not_in_sf": 0,
+    "not_synced_optout": 2,
+    "rows": 7,
+    "sync_pending": 1,
+    "unverified": 0
+  },
+  "unverified_because": [],
+  "verified": true
+}

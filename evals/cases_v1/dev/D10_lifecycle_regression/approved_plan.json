@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "0fc1f224ef14cce91efa6e2a58017cf0966a96bad46569d145bdc4681d568b30",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D10_lifecycle_regression",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "leo@eta.example",
+      "row_id": "1",
+      "writes": {
+        "lead_source": "webinar"
+      }
+    }
+  ]
+}

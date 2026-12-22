@@ -1,0 +1,11 @@
+{
+  "approval_should_block": false,
+  "case_id": "D02_replayed_idempotency_key",
+  "expect_dead_letters": 0,
+  "expect_replays": 1,
+  "expected_block_reason": "",
+  "expected_incidents": [],
+  "expected_proposals": [],
+  "notes": "",
+  "split": "dev"
+}

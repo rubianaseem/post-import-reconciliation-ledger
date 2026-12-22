@@ -1,0 +1,2 @@
+row_id,email,record_id,status,applied_at,plan_sha256,error_code,error_message,idempotency_key,secondary_email_match
+1,sam@xi.example,C-1701,updated,2026-12-22T08:30:00Z,addbc9bf686aefab5c860c824f51856f2efe7620e1a2c6d01b891b8e28f701a9,,,k-d17-1,

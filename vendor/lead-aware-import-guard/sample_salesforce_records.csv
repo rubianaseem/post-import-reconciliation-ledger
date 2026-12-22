@@ -1,0 +1,10 @@
+# SYNTHETIC DATA. Salesforce Lead and Contact records served by the local fixture, split by object. No real people.
+object,Email,HasOptedOutOfEmail,IsConverted
+Contact,grace.mensah@northwind.example.com,true,false
+Lead,daniel.clarke@harbour.example.com,true,false
+Lead,  KOFI.ASANTE@IRONOAK.EXAMPLE.COM ,true,false
+Contact,chen.wei@bluefin.example.com,false,false
+Lead,quinn.silva@fernhill.example.com,true,true
+Contact,hannah.weber@lumen.example.com,false,false
+Lead,noise.two@elsewhere.example.com,true,false
+Contact,amara.okafor@northwind.example.com,false,false

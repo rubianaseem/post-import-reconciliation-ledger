@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "c3ea18bc0e6f7da87b936f28b4efde879213f041dd023669de79ad71a9fa3c47",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D04_import_row_failed",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "create",
+      "email": "eve@alpha.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Alpha"
+      }
+    }
+  ]
+}

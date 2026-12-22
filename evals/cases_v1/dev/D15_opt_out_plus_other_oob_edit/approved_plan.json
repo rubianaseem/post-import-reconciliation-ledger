@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-22T09:00:00Z",
+  "approved_by": "rubia",
+  "expected_plan_sha256": "c829241ab9a1442b606db36f11d7555d727ce060a4fd7370a23839d915dcd603",
+  "expires_at": "2026-12-23T09:00:00Z",
+  "import_id": "D15_opt_out_plus_other_oob_edit",
+  "removed_rows": [],
+  "rows": [
+    {
+      "action": "update",
+      "email": "quinn@mu.example",
+      "row_id": "1",
+      "writes": {
+        "company": "Mu Ltd"
+      }
+    }
+  ]
+}

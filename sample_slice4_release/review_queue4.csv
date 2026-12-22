@@ -1,0 +1,6 @@
+change_id,row,record,property,code,severity,detail,layer
+imp2-ca2cdc1ff9,6,rec_7e6fde3073,,INJECTION_TEXT,high,instruction-like text quarantined; not shown,slice2
+imp4-37c59cfd9d,1,rec_e357733d53,hs_email_optout,COVERAGE_OPTOUT_NOT_SYNCED,high,"Salesforce Lead is opted out; this contact is not syncing with HubSpot, so the opt-out will not arrive until first sync; row held",slice4
+imp4-37c59cfd9d,4,rec_d5b5f41f3b,hs_email_optout,COVERAGE_OPTOUT_NOT_SYNCED,high,"Salesforce Lead is opted out; this contact is not syncing with HubSpot, so the opt-out will not arrive until first sync; row held",slice4
+imp4-37c59cfd9d,,,numemployees,DEPENDENCY_NEW_SINCE_LOCAL_FILE,medium,list ls-303 'Headcount over 200' exists at the source but not in the reviewed local file; references numemployees,slice4
+imp4-37c59cfd9d,,,annual_revenue,DEPENDENCY_NEW_SINCE_LOCAL_FILE,medium,workflow wf-106 'Revenue tier routing' exists at the source but not in the reviewed local file; references annual_revenue,slice4
